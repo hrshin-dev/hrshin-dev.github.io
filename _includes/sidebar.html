@@ -50,6 +50,14 @@
                   <span class="text-muted ms-1">({{ unity_posts }})</span>
                 </a>
               </li>
+              {% assign ai_posts = site.posts | where: "categories", "AI" | size %}
+              <li class="nav-item">
+                <a href="{{ '/categories/ai/' | relative_url }}" class="nav-link">
+                  <i class="fa-fw fas fa-folder"></i>
+                  <span>AI</span>
+                  <span class="text-muted ms-1">({{ ai_posts }})</span>
+                </a>
+              </li>
               {% assign etc_posts_upper = site.posts | where: "categories", "ETC" | size %}
               {% assign etc_posts_lower = site.posts | where: "categories", "Etc" | size %}
               {% assign etc_posts = etc_posts_upper | plus: etc_posts_lower %}
